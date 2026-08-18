@@ -1,0 +1,30 @@
+﻿<Window x:Class="PL.Volunteer.ChosenCall"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:PL.Volunteer"
+        mc:Ignorable="d"
+        Icon="../images/road.png"
+        Title="ChosenCall" Height="600" Width="600"
+        DataContext="{Binding RelativeSource={RelativeSource Mode=Self}}">
+    <Window.Resources>
+        <!--change the font of the label-->
+        <Style TargetType="Label">
+            <Setter Property="FontFamily" Value="Comic Sans MS" />
+        </Style>
+    </Window.Resources>
+    <Grid Background="#ffdec4">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="3*"/>
+        </Grid.RowDefinitions>
+        <!--the description of the call-->
+        <StackPanel Grid.Row="0" Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Center">
+            <Label Content="Description: " Foreground="White" Background="Black" FontSize="20"/>
+            <Label Content="{Binding Description}" FontSize="20"/>
+        </StackPanel>
+        <!--the map that shows the location of the call and the volunteer and the route between them-->
+        <Image Grid.Row="1" Source="{Binding Map}" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+    </Grid>
+</Window>

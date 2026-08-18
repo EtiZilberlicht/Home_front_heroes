@@ -1,0 +1,238 @@
+﻿<Window x:Class="PL.MainWindow"
+        Closing="Window_Closing"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:PL"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800"
+        WindowState="Maximized"
+        Icon="images/help.png"
+        DataContext="{Binding RelativeSource={RelativeSource Mode=Self}}">
+    <Window.Resources>
+        <!--design for buttons at the main window that override the default design-->
+        <Style x:Key="ButtonDesign2" TargetType="Button"
+               BasedOn="{StaticResource ButtonDesign}">
+            <Setter Property="Background" Value="White"/>
+            <Setter Property="BorderBrush" Value="White"/>
+            <Style.Triggers>
+                <Trigger Property="IsMouseOver" Value="True">
+                    <Setter Property="Background" Value="DarkSalmon"/>
+                    <Setter Property="Foreground" Value="White"/>
+                    <Setter Property="Cursor" Value="Hand"/>
+                </Trigger>
+            </Style.Triggers>
+        </Style>
+        <!--special design for the login button-->
+        <Style x:Key="ButtonDesign3" TargetType="Button"
+               BasedOn="{StaticResource ButtonDesign}">
+            <Setter Property="Background" Value="DarkSalmon"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Grid>
+                            <Border Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness= "{TemplateBinding BorderThickness}" CornerRadius="5" >
+                                <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                            </Border>
+                        </Grid>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+        <!--design for the icon button-->
+        <Style x:Key="StyleForIcon" TargetType="Button"
+                              BasedOn="{StaticResource ButtonDesign}">
+            <Style.Triggers>
+                <Trigger Property="IsMouseOver" Value="True">
+                    <Setter Property="Cursor" Value="Hand"/>
+                </Trigger>
+            </Style.Triggers>
+        </Style>
+        <!--showing the about us window when the user clicks on the about us button-->
+    </Window.Resources>
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="2*"/>
+            <RowDefinition Height="5*"/>
+            <RowDefinition Height="5*"/>
+            <RowDefinition Height="5*"/>
+            <RowDefinition Height="5*"/>
+        </Grid.RowDefinitions>
+        <!--make the background of the login window darker-->
+        <Rectangle Grid.Row="0" Grid.RowSpan="5" Fill="Black" Opacity="0.7" Canvas.ZIndex="1"
+                        Visibility="{Binding ToLogIn, Converter={StaticResource ConvertLoginAndAboutUsToVisibleKey}}"/>
+        <!--the upper part of the main window-->
+        <Grid Grid.Row="0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="6*"/>
+            </Grid.ColumnDefinitions>
+
+            <Viewbox Grid.Column="0">
+                <Button Grid.Column="0" Content="🤝" Background="White" BorderBrush="White" Style="{StaticResource StyleForIcon}" VerticalAlignment="Center" HorizontalAlignment="Center" Click="firstSight_Click"/>
+            </Viewbox>
+            <Viewbox Grid.Column="1" HorizontalAlignment="Stretch" VerticalAlignment="Stretch">
+                <Button Width="150" Height="50" Margin="10" Style="{StaticResource ButtonDesign2}" Click="btnAboutUs_Click">
+                    <TextBlock Text="About Us" FontSize="25"/>
+                </Button>
+            </Viewbox>
+            <Viewbox Grid.Column="2" HorizontalAlignment="Stretch" VerticalAlignment="Stretch">
+                <Button Width="150" Height="50" Margin="10" Style="{StaticResource ButtonDesign2}" Click="btnLogin_Click">
+                    <TextBlock Text="Log In" FontSize="25"/>
+                </Button>
+            </Viewbox>
+        </Grid>
+        <!--small window that pops up when the user clicks on the login button-->
+        <Viewbox Grid.Row="2" Grid.RowSpan="2" Canvas.ZIndex="1" Visibility="{Binding ToLogIn, Converter={StaticResource ConvertLoginAndAboutUsToVisibleKey}}">
+            <Grid>
+                <Rectangle Margin="2" StrokeThickness="1" Stroke="Black" Canvas.ZIndex="2"/>
+                <StackPanel Background="White" Canvas.ZIndex="1" Height="250" Width="200">
+                    <Button Margin="10" Content="❌" FontSize="7" Background="LightCoral" Width="15" Height="15" HorizontalAlignment="Left" Click="btnCloseLogin_Click"/>
+                    <Label Margin="10,0,10,1" HorizontalAlignment="Center">
+                        <TextBlock Text="Log in" FontSize="15" FontWeight="Bold"/>
+                    </Label>
+                    <!--user name and password-->
+                    <Label Margin="10,5,10,0" Content="Username" />
+                    <Grid Margin="0,0,15,0" Height="25">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="Auto"/>
+                        </Grid.ColumnDefinitions>
+                        <TextBox Grid.Column="0" Margin="10,0,10,0" Text="{Binding UserName}" HorizontalContentAlignment="Left" VerticalContentAlignment="Center"/>
+                        <Label Grid.Column="1" HorizontalAlignment="Center" Content="👤" BorderThickness="0" Background="White" Width="30" Height="30"/>
+                    </Grid>
+                    <Label Margin="10,10,10,0" Content="Password"/>
+                    <Grid Margin="0,0,15,0" Height="25">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="Auto"/>
+                        </Grid.ColumnDefinitions>
+                        <PasswordBox Grid.Column="0"  PasswordChar="•" Margin="10,0,10,0" Password="" Visibility="{Binding EyeSign, Converter={StaticResource HidePasswordDotsKey}}" HorizontalContentAlignment="Left" VerticalContentAlignment="Center" PasswordChanged="updPass_PasswordChanged"/>
+                        <!--the actual text of the password that will appear when the user hovers over on the eye icon-->
+                        <TextBox Grid.Column="0" Margin="10,0,10,0" Text = "{Binding Password}" Visibility="{Binding EyeSign, Converter={StaticResource ShowPasswordKey}}" HorizontalContentAlignment="Left" VerticalContentAlignment="Center"/>
+                        <Label Grid.Column="1" BorderThickness="0" HorizontalAlignment="Center" Background="White" Width="30" Height="30" MouseEnter="seePass_MouseEnter" MouseLeave="dontSeePass_MouseLeave">
+                            <TextBlock Text="👁️" TextDecorations="{Binding EyeSign, Converter={StaticResource ConvertEyeWithLineKey}}"
+                                   Foreground="{Binding EyeSign, Converter={StaticResource ConvertEyeColorKey}}"/>
+                        </Label>
+                    </Grid>
+                    <Button Margin="10" Height="30" Content="Log in" Click="btnLoginTry_Click" Style="{StaticResource ButtonDesign3}" IsDefault="True"/>
+                </StackPanel>
+            </Grid>
+        </Viewbox>
+        <!--the content of "about us"-->
+        <ScrollViewer Grid.Row="1" Grid.RowSpan="4">
+            <StackPanel>
+                <Grid>
+                    <Image Grid.Row="1" Grid.RowSpan="2" Source="Images/main.jpg" Stretch="UniformToFill" VerticalAlignment="Center" HorizontalAlignment="Center"/>
+                    <Viewbox HorizontalAlignment="Center" VerticalAlignment="Center">
+                        <Label Content="Homefront Heroes" FontSize="20" FontFamily="Comic Sans MS" FontStyle="Italic" Foreground="#FFF6F2F2"/>
+                    </Viewbox>
+                </Grid>
+                <Grid Visibility="{Binding AboutUs, Converter={StaticResource ConvertLoginAndAboutUsToVisibleKey}}">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition/>
+                        <ColumnDefinition/>
+                    </Grid.ColumnDefinitions>
+                    <Viewbox Grid.Column="0" >
+                        <TextBlock TextWrapping="Wrap" TextAlignment="Center" VerticalAlignment="Stretch"  FontSize="30" Margin="20">
+            Welcome to Homefront Heroes,
+            <LineBreak/>
+            where we proudly stand beside the women who stand behindour reservists.
+                        </TextBlock>
+                    </Viewbox>
+                    <Viewbox Grid.Column="1">
+                        <Image Grid.Column="1" Source="Images/aboutUs1.jpg" Height="200" VerticalAlignment="Bottom" HorizontalAlignment="Center" Stretch="UniformToFill"/>
+                    </Viewbox>
+                </Grid>
+                <Grid Visibility="{Binding AboutUs, Converter={StaticResource ConvertLoginAndAboutUsToVisibleKey}}">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition/>
+                        <ColumnDefinition/>
+                    </Grid.ColumnDefinitions>
+                    <Viewbox Grid.Column="1">
+                        <TextBlock TextWrapping="Wrap" TextAlignment="Center" VerticalAlignment="Center" FontSize="30" Margin="20">
+                    We understand the unique challenges faced by 
+                    <LineBreak/>
+                    of reservists during their loved ones' service.
+                    <LineBreak/>
+                    Our mission is to provide meaningful support 
+                    <LineBreak/>
+                    to the incredible women who keep things running at home,
+                    <LineBreak/>
+                    ensuring they feel valued, cared for, and empowered.
+                        </TextBlock>
+                    </Viewbox>
+                    <Viewbox Grid.Column="0">
+                        <Image Grid.Column="0" Source="Images/aboutUs2.jpg" Height="200" VerticalAlignment="Bottom" HorizontalAlignment="Center" Stretch="UniformToFill"/>
+                    </Viewbox>
+                </Grid>
+                <Grid Visibility="{Binding AboutUs, Converter={StaticResource ConvertLoginAndAboutUsToVisibleKey}}">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition/>
+                        <ColumnDefinition/>
+                    </Grid.ColumnDefinitions>
+                    <Viewbox Grid.Column="0">
+                        <TextBlock TextWrapping="Wrap" TextAlignment="Center" VerticalAlignment="Center" FontSize="30" Margin="20">
+                At Homefront Heroes, we offer a range of services designed to lighten the load 
+               <LineBreak/>
+                and bring peace of mind:  
+                <LineBreak/>
+                ▷ Cleaning and Housekeeping ◁
+                <LineBreak/>
+                ▷ Laundry and Ironing ◁
+                <LineBreak/>
+                ▷ Transportation ◁
+                <LineBreak/>        
+                ▷ Babysitting ◁
+                <LineBreak/>
+                ▷ Grocery Shopping ◁
+
+                        </TextBlock>
+                    </Viewbox>
+                    <Viewbox Grid.Column="1">
+                        <Image Grid.Column="1" Source="Images/aboutUs3.jpg" Height="200" VerticalAlignment="Bottom" HorizontalAlignment="Center" Stretch="UniformToFill"/>
+                    </Viewbox>
+                </Grid>
+                <Grid Visibility="{Binding AboutUs, Converter={StaticResource ConvertLoginAndAboutUsToVisibleKey}}">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition/>
+                        <ColumnDefinition/>
+                    </Grid.ColumnDefinitions>
+                    <Viewbox Grid.Column="1">
+                        <TextBlock TextWrapping="Wrap" TextAlignment="Center" VerticalAlignment="Center" FontSize="30" Margin="20">
+                Our dedicated volunteers and team members work tirelessly
+                <LineBreak/>
+                to create a supportive community,
+                <LineBreak/>
+                one task at a time. Together, we make a difference,
+                <LineBreak/>        
+                honoring the resilience and strength of the women who support those who serve.
+                        </TextBlock>
+                    </Viewbox>
+                    <Viewbox  Grid.Column="0">
+                        <Image Source="Images/abotUs4.jpg" Height="200" VerticalAlignment="Bottom" HorizontalAlignment="Center" Stretch="UniformToFill"/>
+                    </Viewbox>
+                </Grid>
+                <Viewbox Visibility="{Binding AboutUs, Converter={StaticResource ConvertLoginAndAboutUsToVisibleKey}}">
+                    <TextBlock TextWrapping="Wrap" TextAlignment="Center" VerticalAlignment="Center" FontSize="30" Margin="20">
+                Join us in making a positive impact—because when we support each other, we all thrive.
+                    </TextBlock>
+                </Viewbox>
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                    <Button Height="50" Width="50" BorderThickness="0" Background="Transparent" Click="btnInstagram_Click">
+                        <Image Source="Images/instagram.png" Stretch="Uniform" />
+                    </Button>
+                    <Button Height="50" Width="50" BorderThickness="0" Background="Transparent" Click="btnIFacebook_Click">
+                        <Image Source="Images/facebook.png" Stretch="Uniform" />
+                    </Button>
+                </StackPanel>
+                <Label Content="© 2024 Homefront Heroes. All rights reserved." HorizontalAlignment="Center"/>
+            </StackPanel>
+        </ScrollViewer>
+
+    </Grid>
+
+</Window>

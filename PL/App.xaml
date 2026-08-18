@@ -1,0 +1,68 @@
+﻿<Application x:Class="PL.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:PL"
+             StartupUri="MainWindow.xaml">
+    <Application.Resources>
+        <local:CallTypeCollection x:Key="CallTypeCollectionKey"/>
+        <local:CallStatusCollection x:Key="CallStatusCollectionKey"/>
+        <local:CallSortCollection x:Key="CallSortCollectionKey"/>
+        <local:CallFilterCollection x:Key="CallFilterCollectionKey"/>
+        <local:ClosedCallInListPropCollection x:Key="ClosedCallInListPropCollectionKey"/>
+        <local:OpenCallInListPropCollection x:Key="OpenCallInListPropCollectionKey"/>
+        <local:RoleOptions x:Key="RoleOptionsKey"/>
+        <local:DistanceTypeCollection x:Key="DistanceTypeCollectionKey"/>
+        <local:ConvertAddToVisible x:Key="ConvertAddToVisibleKey"/>
+        <local:ConvertUpdateToUnEnabled x:Key="ConvertUpdateToUnEnabledKey"/>
+        <local:ConvertLoginAndAboutUsToVisible x:Key="ConvertLoginAndAboutUsToVisibleKey"/>
+        <local:ConvertFilterToOptionsList x:Key="ConvertFilterToOptionsListKey"/>
+        <local:ConvertFilterToEnable x:Key="ConvertFilterToEnableKey"/>
+        <local:ConvertDeleteToVisible x:Key="ConvertDeleteToVisibleKey"/>
+        <local:ConvertEyeWithLine x:Key="ConvertEyeWithLineKey"/>
+        <local:ConvertEyeColor x:Key="ConvertEyeColorKey"/>
+        <local:ConvertCancelToVisible x:Key="ConvertCancelToVisibleKey"/>
+        <local:ConvertProgressBarValue x:Key="ConvertProgressBarValueKey"/>
+        <local:ConvertProgressBarColor x:Key="ConvertProgressBarColorKey"/>
+        <local:ConvertTypeToIcon x:Key="ConvertTypeToIconKey"/>
+        <local:ConvertNullToCollapsed x:Key="ConvertNullToCollapsedKey"/>
+        <local:ConvertNullToCollapsed2 x:Key="ConvertNullToCollapsed2Key"/>
+        <local:ConvertNullToVisible x:Key="ConvertNullToVisibleKey"/>
+        <local:ConvertIsActiveToEnable x:Key="ConvertIsActiveToEnableKey"/>
+        <local:ConvertNullToEnable x:Key="ConvertNullToEnableKey"/>
+        <local:ShowPassword x:Key="ShowPasswordKey"/>
+        <local:HidePasswordDots x:Key="HidePasswordDotsKey"/>
+        <local:ValidityOfPhone x:Key="ValidityOfPhoneKey"/>
+        <local:StringToIntWithFallbackConverter x:Key="StringToIntWithFallbackConverterKey"/>
+        <local:StringToDoubleWithFallbackConverter x:Key="StringToDoubleWithFallbackConverterKey"/>
+        <local:ConvertCoordinatesToolTip x:Key="ConvertCoordinatesToolTipKey"/>
+        <local:ConvertCoordinatesRedBorder x:Key="ConvertCoordinatesRedBorderKey"/>
+        <local:ConvertCoordinatesMassage x:Key="ConvertCoordinatesMassageKey"/>
+        <local:ConvertIsSimulatingButton x:Key="ConvertIsSimulatingButtonKey"/>
+        <local:ConvertSimulatingToEnable x:Key="ConvertSimulatingToEnableKey"/>
+
+        <!-- Define the style of the button -->
+        <Style x:Key="ButtonDesign" TargetType="Button">
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="FontFamily" Value="Comic Sans MS"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Grid>
+                            <Border Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness= "{TemplateBinding BorderThickness}" CornerRadius="10" >
+                                <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                            </Border>
+                        </Grid>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+            <Style.Triggers>
+                <Trigger Property="IsMouseOver" Value="True">
+                    <Setter Property="BorderThickness" Value="1" />
+                    <Setter Property="FontWeight" Value="Bold" />
+                </Trigger>
+            </Style.Triggers>
+        </Style>
+    </Application.Resources>
+</Application>
+
+

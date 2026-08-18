@@ -1,0 +1,73 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+	<BaseOutputPath>$(SolutionDir)\bin\</BaseOutputPath>
+	<OutputPath>$(SolutionDir)\bin\</OutputPath>
+	<AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+	<AppendRuntimeIdentifierToOutputPath>false</AppendRuntimeIdentifierToOutputPath>
+	<UseCommonOutputDirectory>true</UseCommonOutputDirectory>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Images\aaa.jpg" />
+    <None Remove="Images\abotUs4.jpg" />
+    <None Remove="Images\aboutUs1.jpg" />
+    <None Remove="Images\aboutUs2.jpg" />
+    <None Remove="Images\aboutUs3.jpg" />
+    <None Remove="Images\answer.png" />
+    <None Remove="Images\cleaning.png" />
+    <None Remove="Images\cooking.png" />
+    <None Remove="Images\facebook.png" />
+    <None Remove="Images\group.png" />
+    <None Remove="Images\help.png" />
+    <None Remove="Images\history.png" />
+    <None Remove="Images\instagram.png" />
+    <None Remove="Images\iron.png" />
+    <None Remove="Images\main.jpg" />
+    <None Remove="Images\milk.png" />
+    <None Remove="Images\profile.png" />
+    <None Remove="Images\road.png" />
+    <None Remove="Images\shopping-bag.png" />
+    <None Remove="Images\telephone.png" />
+    <None Remove="Images\user.png" />
+    <None Remove="Images\vehicles.png" />
+    <None Remove="Images\washing.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\BL\BL.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Images\abotUs4.jpg" />
+    <Resource Include="Images\aboutUs1.jpg" />
+    <Resource Include="Images\aboutUs2.jpg" />
+    <Resource Include="Images\aboutUs3.jpg" />
+    <Resource Include="Images\answer.png" />
+    <Resource Include="Images\cleaning.png" />
+    <Resource Include="Images\cooking.png" />
+    <Resource Include="Images\facebook.png" />
+    <Resource Include="Images\group.png" />
+    <Resource Include="Images\help.png" />
+    <Resource Include="Images\history.png" />
+    <Resource Include="Images\instagram.png" />
+    <Resource Include="Images\iron.png" />
+    <Resource Include="Images\main.jpg">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\milk.png" />
+    <Resource Include="Images\profile.png" />
+    <Resource Include="Images\road.png" />
+    <Resource Include="Images\shopping-bag.png" />
+    <Resource Include="Images\telephone.png" />
+    <Resource Include="Images\user.png" />
+    <Resource Include="Images\vehicles.png" />
+    <Resource Include="Images\washing.png" />
+  </ItemGroup>
+
+</Project>

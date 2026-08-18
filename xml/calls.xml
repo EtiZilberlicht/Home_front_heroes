@@ -1,0 +1,663 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfCall xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Call>
+    <Id>1</Id>
+    <CallType>Cooking</CallType>
+    <Address>Jabotinsky 12, Bnei Brak</Address>
+    <Latitude>32.0863</Latitude>
+    <Longitude>34.8358</Longitude>
+    <Open>2026-08-16T09:14:02</Open>
+    <Description>Cooking dinner</Description>
+    <MaxEnd xsi:nil="true" />
+  </Call>
+  <Call>
+    <Id>2</Id>
+    <CallType>Transportation</CallType>
+    <Address>Jabotinsky 12, Bnei Brak</Address>
+    <Latitude>32.0863</Latitude>
+    <Longitude>34.8358</Longitude>
+    <Open>2026-08-18T16:00:02</Open>
+    <Description>School Transportation</Description>
+    <MaxEnd xsi:nil="true" />
+  </Call>
+  <Call>
+    <Id>3</Id>
+    <CallType>Ironing</CallType>
+    <Address>Herzl 34, Ramat Gan</Address>
+    <Latitude>32.0825</Latitude>
+    <Longitude>34.8147</Longitude>
+    <Open>2026-08-12T10:00:02</Open>
+    <Description>Ironing beddings</Description>
+    <MaxEnd>2026-08-14T09:28:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>4</Id>
+    <CallType>Transportation</CallType>
+    <Address>Herzl 34, Ramat Gan</Address>
+    <Latitude>32.0825</Latitude>
+    <Longitude>34.8147</Longitude>
+    <Open>2026-08-13T03:59:02</Open>
+    <Description>Class Transportation</Description>
+    <MaxEnd>2026-08-17T18:11:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>5</Id>
+    <CallType>Laundry</CallType>
+    <Address>Rabbi Akiva 5, Elad</Address>
+    <Latitude>32.0506</Latitude>
+    <Longitude>34.9578</Longitude>
+    <Open>2026-08-17T09:23:02</Open>
+    <Description>Help with laundry</Description>
+    <MaxEnd>2026-08-20T15:46:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>6</Id>
+    <CallType>Transportation</CallType>
+    <Address>Rabbi Akiva 5, Elad</Address>
+    <Latitude>32.0506</Latitude>
+    <Longitude>34.9578</Longitude>
+    <Open>2026-08-13T18:32:02</Open>
+    <Description>School Transportation</Description>
+    <MaxEnd>2026-08-17T19:09:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>7</Id>
+    <CallType>Transportation</CallType>
+    <Address>Rothschild 45, Petach Tikva</Address>
+    <Latitude>32.0888</Latitude>
+    <Longitude>34.8764</Longitude>
+    <Open>2026-08-12T20:26:02</Open>
+    <Description>School Transportation</Description>
+    <MaxEnd>2026-08-15T04:33:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>8</Id>
+    <CallType>Transportation</CallType>
+    <Address>Rothschild 45, Petach Tikva</Address>
+    <Latitude>32.0888</Latitude>
+    <Longitude>34.8764</Longitude>
+    <Open>2026-08-13T00:03:02</Open>
+    <Description>School Transportation</Description>
+    <MaxEnd>2026-08-20T18:01:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>9</Id>
+    <CallType>Transportation</CallType>
+    <Address>HaRav Kook 7, Givat Shmuel</Address>
+    <Latitude>32.0784</Latitude>
+    <Longitude>34.8483</Longitude>
+    <Open>2026-08-12T02:37:02</Open>
+    <Description>School Transportation</Description>
+    <MaxEnd>2026-08-20T00:53:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>10</Id>
+    <CallType>Cleaning</CallType>
+    <Address>HaRav Kook 7, Givat Shmuel</Address>
+    <Latitude>32.0784</Latitude>
+    <Longitude>34.8483</Longitude>
+    <Open>2026-08-17T03:47:02</Open>
+    <Description>Cleaning the house</Description>
+    <MaxEnd>2026-08-23T04:58:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>11</Id>
+    <CallType>Cleaning</CallType>
+    <Address>Ben Gurion 23, Bnei Brak</Address>
+    <Latitude>32.088</Latitude>
+    <Longitude>34.8332</Longitude>
+    <Open>2026-08-13T23:35:02</Open>
+    <Description>Cleaning the house</Description>
+    <MaxEnd>2026-08-19T20:01:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>12</Id>
+    <CallType>Ironing</CallType>
+    <Address>Ben Gurion 23, Bnei Brak</Address>
+    <Latitude>32.088</Latitude>
+    <Longitude>34.8332</Longitude>
+    <Open>2026-08-12T14:51:02</Open>
+    <Description>Ironing beddings</Description>
+    <MaxEnd>2026-08-14T08:12:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>13</Id>
+    <CallType>Ironing</CallType>
+    <Address>Arlozorov 16, Ramat Gan</Address>
+    <Latitude>32.0842</Latitude>
+    <Longitude>34.8106</Longitude>
+    <Open>2026-08-13T08:12:02</Open>
+    <Description>Ironing pants</Description>
+    <MaxEnd>2026-08-19T05:11:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>14</Id>
+    <CallType>Transportation</CallType>
+    <Address>Arlozorov 16, Ramat Gan</Address>
+    <Latitude>32.0842</Latitude>
+    <Longitude>34.8106</Longitude>
+    <Open>2026-08-14T05:23:02</Open>
+    <Description>Class Transportation</Description>
+    <MaxEnd>2026-08-15T10:16:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>15</Id>
+    <CallType>Transportation</CallType>
+    <Address>HaRav Yosef Karo 11, Elad</Address>
+    <Latitude>32.0531</Latitude>
+    <Longitude>34.9602</Longitude>
+    <Open>2026-08-17T17:53:02</Open>
+    <Description>School Transportation</Description>
+    <MaxEnd>2026-08-25T09:44:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>16</Id>
+    <CallType>Ironing</CallType>
+    <Address>HaRav Yosef Karo 11, Elad</Address>
+    <Latitude>32.0531</Latitude>
+    <Longitude>34.9602</Longitude>
+    <Open>2026-08-13T22:24:02</Open>
+    <Description>Ironing shirts</Description>
+    <MaxEnd>2026-08-18T01:52:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>17</Id>
+    <CallType>Laundry</CallType>
+    <Address>HaHistadrut 54, Petach Tikva</Address>
+    <Latitude>32.0853</Latitude>
+    <Longitude>34.8775</Longitude>
+    <Open>2026-08-15T08:13:02</Open>
+    <Description>Help with laundry</Description>
+    <MaxEnd>2026-08-21T03:42:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>18</Id>
+    <CallType>Laundry</CallType>
+    <Address>HaHistadrut 54, Petach Tikva</Address>
+    <Latitude>32.0853</Latitude>
+    <Longitude>34.8775</Longitude>
+    <Open>2026-08-12T05:58:02</Open>
+    <Description>Help with laundry</Description>
+    <MaxEnd>2026-08-15T12:31:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>19</Id>
+    <CallType>Cooking</CallType>
+    <Address>HaNassi 2, Givat Shmuel</Address>
+    <Latitude>32.0779</Latitude>
+    <Longitude>34.8512</Longitude>
+    <Open>2026-08-16T07:39:02</Open>
+    <Description>Cooking lunch</Description>
+    <MaxEnd>2026-08-22T09:39:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>20</Id>
+    <CallType>Cleaning</CallType>
+    <Address>HaNassi 2, Givat Shmuel</Address>
+    <Latitude>32.0779</Latitude>
+    <Longitude>34.8512</Longitude>
+    <Open>2026-08-12T20:11:02</Open>
+    <Description>Cleaning the house</Description>
+    <MaxEnd>2026-08-14T11:20:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>21</Id>
+    <CallType>Ironing</CallType>
+    <Address>Shderot HaShalom 8, Bnei Brak</Address>
+    <Latitude>32.0845</Latitude>
+    <Longitude>34.8364</Longitude>
+    <Open>2026-08-17T17:04:02</Open>
+    <Description>Ironing pants</Description>
+    <MaxEnd>2026-08-20T06:28:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>22</Id>
+    <CallType>Transportation</CallType>
+    <Address>Shderot HaShalom 8, Bnei Brak</Address>
+    <Latitude>32.0845</Latitude>
+    <Longitude>34.8364</Longitude>
+    <Open>2026-08-14T13:32:02</Open>
+    <Description>Class Transportation</Description>
+    <MaxEnd>2026-08-25T05:09:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>23</Id>
+    <CallType>Ironing</CallType>
+    <Address>Aluf David 29, Ramat Gan</Address>
+    <Latitude>32.0869</Latitude>
+    <Longitude>34.8196</Longitude>
+    <Open>2026-08-17T14:16:02</Open>
+    <Description>Ironing beddings</Description>
+    <MaxEnd>2026-08-25T12:39:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>24</Id>
+    <CallType>Laundry</CallType>
+    <Address>Aluf David 29, Ramat Gan</Address>
+    <Latitude>32.0869</Latitude>
+    <Longitude>34.8196</Longitude>
+    <Open>2026-08-15T14:41:02</Open>
+    <Description>Help with laundry</Description>
+    <MaxEnd>2026-08-16T22:15:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>25</Id>
+    <CallType>Ironing</CallType>
+    <Address>Haim Weizman 19, Elad</Address>
+    <Latitude>32.0492</Latitude>
+    <Longitude>34.9558</Longitude>
+    <Open>2026-08-17T14:06:02</Open>
+    <Description>Ironing shirts</Description>
+    <MaxEnd>2026-08-26T13:54:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>26</Id>
+    <CallType>Babysitting</CallType>
+    <Address>Haim Weizman 19, Elad</Address>
+    <Latitude>32.0492</Latitude>
+    <Longitude>34.9558</Longitude>
+    <Open>2026-08-12T15:41:02</Open>
+    <Description>Babysitting on 2 young children and 2 babies</Description>
+    <MaxEnd>2026-08-23T05:51:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>27</Id>
+    <CallType>GroceryShopping</CallType>
+    <Address>Kaplan 36, Petach Tikva</Address>
+    <Latitude>32.0901</Latitude>
+    <Longitude>34.8798</Longitude>
+    <Open>2026-08-11T19:53:02</Open>
+    <Description>Extensive grocery Shopping</Description>
+    <MaxEnd>2026-08-12T20:00:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>28</Id>
+    <CallType>Laundry</CallType>
+    <Address>Kaplan 36, Petach Tikva</Address>
+    <Latitude>32.0901</Latitude>
+    <Longitude>34.8798</Longitude>
+    <Open>2026-08-14T08:58:02</Open>
+    <Description>Help with laundry</Description>
+    <MaxEnd>2026-08-19T19:22:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>29</Id>
+    <CallType>Transportation</CallType>
+    <Address>HaRav Herzog 14, Givat Shmuel</Address>
+    <Latitude>32.0768</Latitude>
+    <Longitude>34.849</Longitude>
+    <Open>2026-08-12T14:16:02</Open>
+    <Description>School Transportation</Description>
+    <MaxEnd>2026-08-16T06:34:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>30</Id>
+    <CallType>Cleaning</CallType>
+    <Address>HaRav Herzog 14, Givat Shmuel</Address>
+    <Latitude>32.0768</Latitude>
+    <Longitude>34.849</Longitude>
+    <Open>2026-08-16T17:07:02</Open>
+    <Description>Cleaning the house</Description>
+    <MaxEnd>2026-08-23T01:23:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>31</Id>
+    <CallType>Transportation</CallType>
+    <Address>Chazon Ish 40, Bnei Brak</Address>
+    <Latitude>32.0857</Latitude>
+    <Longitude>34.8325</Longitude>
+    <Open>2026-08-16T11:35:02</Open>
+    <Description>Class Transportation</Description>
+    <MaxEnd xsi:nil="true" />
+  </Call>
+  <Call>
+    <Id>32</Id>
+    <CallType>Transportation</CallType>
+    <Address>Chazon Ish 40, Bnei Brak</Address>
+    <Latitude>32.0857</Latitude>
+    <Longitude>34.8325</Longitude>
+    <Open>2026-08-17T10:52:02</Open>
+    <Description>Class Transportation</Description>
+    <MaxEnd xsi:nil="true" />
+  </Call>
+  <Call>
+    <Id>33</Id>
+    <CallType>Cleaning</CallType>
+    <Address>Bialik 22, Ramat Gan</Address>
+    <Latitude>32.0861</Latitude>
+    <Longitude>34.8102</Longitude>
+    <Open>2026-08-18T09:43:02</Open>
+    <Description>Cleaning the house</Description>
+    <MaxEnd>2026-08-24T08:45:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>34</Id>
+    <CallType>GroceryShopping</CallType>
+    <Address>Bialik 22, Ramat Gan</Address>
+    <Latitude>32.0861</Latitude>
+    <Longitude>34.8102</Longitude>
+    <Open>2026-08-12T01:22:02</Open>
+    <Description>Extensive grocery Shopping</Description>
+    <MaxEnd>2026-08-21T18:45:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>35</Id>
+    <CallType>Transportation</CallType>
+    <Address>Mishkanot Yaakov 10, Elad</Address>
+    <Latitude>32.0517</Latitude>
+    <Longitude>34.9589</Longitude>
+    <Open>2026-08-14T06:37:02</Open>
+    <Description>School Transportation</Description>
+    <MaxEnd>2026-08-24T19:54:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>36</Id>
+    <CallType>Cooking</CallType>
+    <Address>Mishkanot Yaakov 10, Elad</Address>
+    <Latitude>32.0517</Latitude>
+    <Longitude>34.9589</Longitude>
+    <Open>2026-08-16T05:50:02</Open>
+    <Description>Cooking breakfast</Description>
+    <MaxEnd>2026-08-24T10:13:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>37</Id>
+    <CallType>Ironing</CallType>
+    <Address>Pinsker 6, Petach Tikva</Address>
+    <Latitude>32.0914</Latitude>
+    <Longitude>34.8731</Longitude>
+    <Open>2026-08-15T15:40:02</Open>
+    <Description>Ironing pants</Description>
+    <MaxEnd>2026-08-20T23:29:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>38</Id>
+    <CallType>Cleaning</CallType>
+    <Address>Pinsker 6, Petach Tikva</Address>
+    <Latitude>32.0914</Latitude>
+    <Longitude>34.8731</Longitude>
+    <Open>2026-08-16T07:30:02</Open>
+    <Description>Cleaning the house</Description>
+    <MaxEnd>2026-08-18T07:13:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>39</Id>
+    <CallType>GroceryShopping</CallType>
+    <Address>HaPardes 33, Givat Shmuel</Address>
+    <Latitude>32.0755</Latitude>
+    <Longitude>34.8508</Longitude>
+    <Open>2026-08-17T17:43:02</Open>
+    <Description>Limited grocery Shopping</Description>
+    <MaxEnd>2026-08-25T00:13:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>40</Id>
+    <CallType>Cleaning</CallType>
+    <Address>HaPardes 33, Givat Shmuel</Address>
+    <Latitude>32.0755</Latitude>
+    <Longitude>34.8508</Longitude>
+    <Open>2026-08-16T15:36:02</Open>
+    <Description>Cleaning the house</Description>
+    <MaxEnd>2026-08-19T03:15:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>41</Id>
+    <CallType>Cleaning</CallType>
+    <Address>Rabbi Dessler 18, Bnei Brak</Address>
+    <Latitude>32.086</Latitude>
+    <Longitude>34.8351</Longitude>
+    <Open>2026-08-11T20:33:02</Open>
+    <Description>Cleaning the house</Description>
+    <MaxEnd>2026-08-19T00:56:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>42</Id>
+    <CallType>Laundry</CallType>
+    <Address>Rabbi Dessler 18, Bnei Brak</Address>
+    <Latitude>32.086</Latitude>
+    <Longitude>34.8351</Longitude>
+    <Open>2026-08-17T22:39:02</Open>
+    <Description>Help with laundry</Description>
+    <MaxEnd>2026-08-22T16:25:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>43</Id>
+    <CallType>Babysitting</CallType>
+    <Address>Eli Cohen 7, Ramat Gan</Address>
+    <Latitude>32.0848</Latitude>
+    <Longitude>34.8169</Longitude>
+    <Open>2026-08-18T01:29:02</Open>
+    <Description>Babysitting on 3 young children and 1 babies</Description>
+    <MaxEnd>2026-08-21T22:53:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>44</Id>
+    <CallType>Ironing</CallType>
+    <Address>Eli Cohen 7, Ramat Gan</Address>
+    <Latitude>32.0848</Latitude>
+    <Longitude>34.8169</Longitude>
+    <Open>2026-08-13T10:01:02</Open>
+    <Description>Ironing beddings</Description>
+    <MaxEnd>2026-08-23T22:08:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>45</Id>
+    <CallType>GroceryShopping</CallType>
+    <Address>Chafetz Chaim 27, Elad</Address>
+    <Latitude>32.0511</Latitude>
+    <Longitude>34.9598</Longitude>
+    <Open>2026-08-14T20:43:02</Open>
+    <Description>Extensive grocery Shopping</Description>
+    <MaxEnd>2026-08-23T00:10:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>46</Id>
+    <CallType>Cooking</CallType>
+    <Address>Chafetz Chaim 27, Elad</Address>
+    <Latitude>32.0511</Latitude>
+    <Longitude>34.9598</Longitude>
+    <Open>2026-08-15T21:44:02</Open>
+    <Description>Cooking breakfast</Description>
+    <MaxEnd>2026-08-17T09:32:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>47</Id>
+    <CallType>Transportation</CallType>
+    <Address>Geula 12, Petach Tikva</Address>
+    <Latitude>32.0882</Latitude>
+    <Longitude>34.8769</Longitude>
+    <Open>2026-08-16T12:15:02</Open>
+    <Description>Class Transportation</Description>
+    <MaxEnd>2026-08-23T02:47:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>48</Id>
+    <CallType>Babysitting</CallType>
+    <Address>Geula 12, Petach Tikva</Address>
+    <Latitude>32.0882</Latitude>
+    <Longitude>34.8769</Longitude>
+    <Open>2026-08-17T20:57:02</Open>
+    <Description>Babysitting on 4 young children and 0 babies</Description>
+    <MaxEnd>2026-08-27T03:41:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>49</Id>
+    <CallType>GroceryShopping</CallType>
+    <Address>Shderot HaNitzanim 5, Givat Shmuel</Address>
+    <Latitude>32.0781</Latitude>
+    <Longitude>34.8497</Longitude>
+    <Open>2026-08-15T21:06:02</Open>
+    <Description>Extensive grocery Shopping</Description>
+    <MaxEnd>2026-08-19T02:14:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>50</Id>
+    <CallType>GroceryShopping</CallType>
+    <Address>Shderot HaNitzanim 5, Givat Shmuel</Address>
+    <Latitude>32.0781</Latitude>
+    <Longitude>34.8497</Longitude>
+    <Open>2026-08-14T16:23:02</Open>
+    <Description>Extensive grocery Shopping</Description>
+    <MaxEnd>2026-08-22T17:26:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>51</Id>
+    <CallType>Ironing</CallType>
+    <Address>Hahagana 31, Bnei Brak</Address>
+    <Latitude>32.0852</Latitude>
+    <Longitude>34.8346</Longitude>
+    <Open>2026-08-15T12:52:02</Open>
+    <Description>Ironing beddings</Description>
+    <MaxEnd>2026-08-21T22:18:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>52</Id>
+    <CallType>Cooking</CallType>
+    <Address>Hahagana 31, Bnei Brak</Address>
+    <Latitude>32.0852</Latitude>
+    <Longitude>34.8346</Longitude>
+    <Open>2026-08-17T06:38:02</Open>
+    <Description>Cooking lunch</Description>
+    <MaxEnd>2026-08-26T16:11:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>53</Id>
+    <CallType>Transportation</CallType>
+    <Address>Derech Yerushalayim 15, Ramat Gan</Address>
+    <Latitude>32.0822</Latitude>
+    <Longitude>34.8119</Longitude>
+    <Open>2026-08-13T09:26:02</Open>
+    <Description>School Transportation</Description>
+    <MaxEnd>2026-08-20T04:20:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>54</Id>
+    <CallType>GroceryShopping</CallType>
+    <Address>Derech Yerushalayim 15, Ramat Gan</Address>
+    <Latitude>32.0822</Latitude>
+    <Longitude>34.8119</Longitude>
+    <Open>2026-08-16T07:54:02</Open>
+    <Description>Extensive grocery Shopping</Description>
+    <MaxEnd>2026-08-22T11:11:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>55</Id>
+    <CallType>Cleaning</CallType>
+    <Address>Meir Ariel 9, Elad</Address>
+    <Latitude>32.0499</Latitude>
+    <Longitude>34.9565</Longitude>
+    <Open>2026-08-14T22:22:02</Open>
+    <Description>Cleaning the house</Description>
+    <MaxEnd>2026-08-22T09:44:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>56</Id>
+    <CallType>Transportation</CallType>
+    <Address>Meir Ariel 9, Elad</Address>
+    <Latitude>32.0499</Latitude>
+    <Longitude>34.9565</Longitude>
+    <Open>2026-08-12T11:20:02</Open>
+    <Description>Class Transportation</Description>
+    <MaxEnd>2026-08-17T18:18:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>57</Id>
+    <CallType>Ironing</CallType>
+    <Address>Neot Avraham 26, Petach Tikva</Address>
+    <Latitude>32.0906</Latitude>
+    <Longitude>34.8782</Longitude>
+    <Open>2026-08-16T23:08:02</Open>
+    <Description>Ironing pants</Description>
+    <MaxEnd>2026-08-20T11:11:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>58</Id>
+    <CallType>Ironing</CallType>
+    <Address>Neot Avraham 26, Petach Tikva</Address>
+    <Latitude>32.0906</Latitude>
+    <Longitude>34.8782</Longitude>
+    <Open>2026-08-15T16:08:02</Open>
+    <Description>Ironing shirts</Description>
+    <MaxEnd>2026-08-19T15:52:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>59</Id>
+    <CallType>Cooking</CallType>
+    <Address>Eshkol 20, Givat Shmuel</Address>
+    <Latitude>32.0772</Latitude>
+    <Longitude>34.8521</Longitude>
+    <Open>2026-08-17T22:36:02</Open>
+    <Description>Cooking lunch</Description>
+    <MaxEnd>2026-08-21T22:38:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>60</Id>
+    <CallType>GroceryShopping</CallType>
+    <Address>Eshkol 20, Givat Shmuel</Address>
+    <Latitude>32.0772</Latitude>
+    <Longitude>34.8521</Longitude>
+    <Open>2026-08-14T01:19:02</Open>
+    <Description>Extensive grocery Shopping</Description>
+    <MaxEnd>2026-08-17T21:13:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>61</Id>
+    <CallType>GroceryShopping</CallType>
+    <Address>Rav Shach 24, Bnei Brak</Address>
+    <Latitude>32.0877</Latitude>
+    <Longitude>34.8368</Longitude>
+    <Open>2026-08-16T11:00:02</Open>
+    <Description>Extensive grocery Shopping</Description>
+    <MaxEnd xsi:nil="true" />
+  </Call>
+  <Call>
+    <Id>62</Id>
+    <CallType>Ironing</CallType>
+    <Address>Rav Shach 24, Bnei Brak</Address>
+    <Latitude>32.0877</Latitude>
+    <Longitude>34.8368</Longitude>
+    <Open>2026-08-18T09:52:02</Open>
+    <Description>Ironing pants</Description>
+    <MaxEnd xsi:nil="true" />
+  </Call>
+  <Call>
+    <Id>63</Id>
+    <CallType>Babysitting</CallType>
+    <Address>Ramat Amidar 17, Ramat Gan</Address>
+    <Latitude>32.0854</Latitude>
+    <Longitude>34.8123</Longitude>
+    <Open>2026-08-18T08:00:02</Open>
+    <Description>Babysitting on 4 young children and 2 babies</Description>
+    <MaxEnd>2026-08-27T09:21:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>64</Id>
+    <CallType>GroceryShopping</CallType>
+    <Address>Ramat Amidar 17, Ramat Gan</Address>
+    <Latitude>32.0854</Latitude>
+    <Longitude>34.8123</Longitude>
+    <Open>2026-08-17T21:33:02</Open>
+    <Description>Limited grocery Shopping</Description>
+    <MaxEnd>2026-08-24T12:44:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>65</Id>
+    <CallType>Babysitting</CallType>
+    <Address>HaAri HaKadosh 12, Elad</Address>
+    <Latitude>32.0519</Latitude>
+    <Longitude>34.9594</Longitude>
+    <Open>2026-08-18T00:46:02</Open>
+    <Description>Babysitting on 1 young children and 2 babies</Description>
+    <MaxEnd>2026-08-29T00:22:02</MaxEnd>
+  </Call>
+  <Call>
+    <Id>66</Id>
+    <CallType>Laundry</CallType>
+    <Address>HaAri HaKadosh 12, Elad</Address>
+    <Latitude>32.0519</Latitude>
+    <Longitude>34.9594</Longitude>
+    <Open>2026-08-18T09:02:02</Open>
+    <Description>Help with laundry</Description>
+    <MaxEnd>2026-08-27T05:36:02</MaxEnd>
+  </Call>
+</ArrayOfCall>
