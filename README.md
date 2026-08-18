@@ -41,5 +41,6 @@ The project is structured according to clean architecture guidelines with a stri
 #### Option B: Using the CLI Terminal
 Open your terminal in the repository root and run:
 ```bash
-dotnet run --project PL\PL.csproj
+cd PL
+dotnet run
 ```
